@@ -944,3 +944,37 @@ header:has(.top-navigation) { position:relative; z-index:10; flex-wrap:nowrap; }
 }
 .accounting .benefitGrid article:last-child { padding-bottom: 0; }
 .accounting .benefitGrid h3 { margin-bottom: 6px; }
+
+
+/* Escala tipográfica compartilhada pelas seções. */
+:root {
+  --texto: 1rem;
+  --rotulo: .9375rem;
+  --subtitulo: 1.125rem;
+  --titulo-painel: clamp(1.375rem, 1.18rem + .65vw, 1.75rem);
+  --titulo-secao: clamp(1.625rem, 1.32rem + 1.05vw, 2.25rem);
+}
+body { font: 400 var(--texto)/1.6 system-ui, sans-serif; }
+h1, h2 { line-height: 1.15; letter-spacing: -.028em; font-weight: 600; }
+.frontdesk h1 {
+  font-size: clamp(2.25rem, 1.6rem + 2.6vw, 3.5rem);
+  line-height: 1.1;
+  max-width: 15ch;
+}
+.frontdesk h1 em { font-family: inherit; font-style: normal; font-weight: inherit; }
+.frontdesk .hero p, .profile p, .accounting p, .faq p { font-size: var(--texto); line-height: 1.6; }
+.profile .lead { font-size: clamp(1.125rem, 1rem + .45vw, 1.375rem); line-height: 1.45; }
+.profile h2, .accounting h2, .newshead h2, .faq h2, .contact-panel h2 { font-size: var(--titulo-secao); }
+.contact-panel h2 { max-width: 15ch; }
+.frontdesk h2, .accounting .benefits h2 { font-size: var(--titulo-painel); }
+.frontdesk .card h3, .accounting .benefitGrid h3, .storytext h3 {
+  font-size: var(--subtitulo);
+  font-weight: 600;
+  letter-spacing: -.012em;
+  line-height: 1.32;
+}
+.frontdesk .card p { font-size: var(--rotulo); line-height: 1.5; }
+.offering summary, .faq summary { font-size: 1.0625rem; line-height: 1.45; }
+.top-navigation, .btn, .newshead a, .contact-links strong { font-size: var(--rotulo); }
+.btn, .portal, .newshead a, .contact-links strong { font-weight: 600; }
+.emblem strong { font-size: 32cqi; }

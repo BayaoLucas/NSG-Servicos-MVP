@@ -978,3 +978,13 @@ h1, h2 { line-height: 1.15; letter-spacing: -.028em; font-weight: 600; }
 .top-navigation, .btn, .newshead a, .contact-links strong { font-size: var(--rotulo); }
 .btn, .portal, .newshead a, .contact-links strong { font-weight: 600; }
 .emblem strong { font-size: 32cqi; }
+
+
+.office-info { grid-column:1/-1; border-top:1px solid #705575; padding-top:20px; }
+.office-info details { margin:0; padding:0; border:0; }
+.office-info summary { width:fit-content; font-size:1rem; }
+.office-info address { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr)); gap:16px; margin:16px 0; font-style:normal; }
+.office-info address a { margin:0; line-height:1.5; text-decoration:none; }
+.office-info address a:hover { text-decoration:underline; }
+.office-info address strong { display:block; color:#ffdf96; }
+.office-info small { display:block; margin-top:16px; color:#eadfeb; }

@@ -30,3 +30,17 @@ rail.addEventListener('scroll', updateControls, { passive: true });
 window.addEventListener('resize', updateControls);
 updateControls();
 
+
+
+const siteMenu = document.querySelector('.site-menu');
+if (siteMenu) {
+  document.addEventListener('click', event => {
+    if (!siteMenu.contains(event.target) || event.target.closest('a')) siteMenu.open = false;
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && siteMenu.open) {
+      siteMenu.open = false;
+      siteMenu.querySelector('summary').focus();
+    }
+  });
+}

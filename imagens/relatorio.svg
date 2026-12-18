@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 410" fill="none">
+<style>.sheet{animation:drift 9s ease-in-out infinite alternate}@keyframes drift{to{transform:translate(2px,-6px)}}@media(prefers-reduced-motion:reduce){.sheet{animation:none}}</style>
+<defs>
+<linearGradient id="folder" x2=".8" y2="1">
+<stop stop-color="#c4a6cd"/>
+<stop offset="1" stop-color="#916b9e"/>
+</linearGradient>
+<pattern id="papergrid" width="15" height="15" patternUnits="userSpaceOnUse">
+<path d="M15 0H0V15" stroke="#ded6db" stroke-width=".8"/>
+</pattern>
+</defs>
+<ellipse cx="245" cy="348" rx="171" ry="24" fill="#250e31" opacity=".5"/>
+<g transform="rotate(-8 235 220)">
+<path d="M68 120q0-10 12-10h88l20 19h192q13 0 13 13v180q0 14-15 14H82q-14 0-14-14z" fill="url(#folder)"/>
+<rect x="87" y="110" width="283" height="204" rx="5" fill="#ded0df"/>
+<g class="sheet">
+<rect x="101" y="64" width="252" height="237" rx="6" fill="#fff9ea"/>
+<path d="M122 86h18v18h-18z" fill="#63396c"/>
+<path d="M126 99v-5m5 5v-9m5 9V88" stroke="#ffe39e" stroke-width="2"/>
+<text x="148" y="100" font-family="system-ui" font-size="14" font-weight="650" fill="#49274e">Relatório contábil</text>
+<path d="M122 119h209" stroke="#d1c2c8"/>
+<rect x="122" y="135" width="209" height="91" fill="url(#papergrid)"/>
+<path d="M126 211l42-23 30 9 47-37 32 8 45-28" stroke="#86598a" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="322" cy="140" r="5" fill="#c49430"/>
+<path d="M122 247h84m-84 10h55" stroke="#d5c5ce" stroke-width="4"/>
+</g>
+<path d="M63 242q0-10 12-10h125l20 12h171q12 0 10 12l-11 69q-2 14-16 14H85q-11 0-13-12z" fill="#edc76f"/>
+<path d="M78 249h117" stroke="#fff0b9" stroke-width="2"/>
+<text x="92" y="303" font-family="Georgia" font-style="italic" font-size="27" fill="#583d35">NSG</text>
+</g>
+</svg>

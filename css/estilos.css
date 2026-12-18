@@ -913,3 +913,37 @@ header:has(.top-navigation) { position:relative; z-index:10; flex-wrap:nowrap; }
   .site-menu-links { left:50%; right:auto; transform:translateX(-50%); width:175px; }
   .top-navigation .portal { padding:10px 13px; }
 }
+
+
+/* Seções institucionais alinhadas à grade de conteúdo. */
+.profile-history {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  align-items: start;
+  gap: clamp(24px, 5vw, 80px);
+  padding-inline: max(5vw, calc((100vw - 1280px) / 2));
+}
+.profile-history h2 { max-width: 15ch; }
+.profile-history h2 span {
+  display: block;
+  margin-top: .25em;
+  color: #ffdf96;
+  font: italic .74em/1.15 Georgia, serif;
+  letter-spacing: -.035em;
+}
+.profile-history .lead { margin-top: 0; }
+.accounting .benefits {
+  background: transparent;
+  border-radius: 0;
+  padding: 0 0 0 clamp(24px, 3vw, 46px);
+  border-left: 1px solid #d8cdd9;
+}
+.accounting .benefitGrid article { border-color: #ddd4de; }
+@media (max-width: 800px) {
+  .profile-history { grid-template-columns: 1fr; }
+  .accounting .benefits {
+    border-left: 0;
+    border-top: 1px solid #d8cdd9;
+    padding: 30px 0 0;
+  }
+}

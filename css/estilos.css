@@ -988,3 +988,19 @@ h1, h2 { line-height: 1.15; letter-spacing: -.028em; font-weight: 600; }
 .office-info address a:hover { text-decoration:underline; }
 .office-info address strong { display:block; color:#ffdf96; }
 .office-info small { display:block; margin-top:16px; color:#eadfeb; }
+
+
+.faq:has(.office-map) {
+  display:grid;
+  grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);
+  gap:clamp(28px,5vw,72px);
+  align-items:start;
+}
+.office-map { min-width:0; }
+.office-map h2 { font-size:var(--titulo-painel); margin-bottom:16px; }
+.office-map iframe { display:block; width:100%; height:190px; border:1px solid #d8cdd9; border-radius:14px; background:#faf8fb; }
+.office-list { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,195px),1fr)); gap:16px; margin-top:16px; }
+.office-list h3 { font-size:1rem; font-weight:600; }
+.office-list address { margin:5px 0; font:normal .9375rem/1.45 system-ui,sans-serif; }
+.office-list a { display:inline-block; padding:6px 0; margin-right:12px; font-size:.9rem; color:#50245f; text-underline-offset:3px; }
+@media(max-width:850px){ .faq:has(.office-map){grid-template-columns:1fr;} }
